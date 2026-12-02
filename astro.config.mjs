@@ -8,7 +8,7 @@ export default defineConfig({
   integrations: [
     starlight({
       plugins: [starlightThemeVintage()],
-      title: 'xiangsora-cosmos',
+      title: 'sora-and-cosmos',
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
     }),
   ],
